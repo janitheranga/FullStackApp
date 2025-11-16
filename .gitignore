@@ -1,0 +1,39 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Build outputs
+**/bin/
+**/obj/
+
+# Publish outputs
+**/publish/
+
+# Dotnet local settings
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Others
+.vscode/
+

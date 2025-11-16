@@ -1,0 +1,7 @@
+# ServerApp .gitignore
+bin/
+obj/
+wwwroot/dist/
+appsettings.*.json.user
+*.vs/*
+
